@@ -9,6 +9,6 @@
 * Understanding the architecture
 * Understanding main.py
 * Extending PyPlan
-* How to create a new Simulator ?
-* How to create a new Agent ?
+* Creating a new Simulator.
+* Creating a new Agent.
 * References
