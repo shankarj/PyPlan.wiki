@@ -1,6 +1,6 @@
 **Getting Started**
 
-* Quickstart
+* [[Quickstart|Quickstart]]
 * Running simulations
 * Understanding simulation Results
 
