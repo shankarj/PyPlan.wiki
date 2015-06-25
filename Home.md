@@ -6,6 +6,6 @@ This python library provides an API to easily create planning algorithms, domain
 
 **Note** : PyPlan is only 6 months old (as of June 25, 2015). I am constantly working on it to improve by writing more test methods and also adding more simulators during my available time. The library structure as well as the documentation is incrementally improving. If you would like to contribute in any aspect or have any questions, please shoot me an email at shankarj@outlook.com.
 
-Usage documentation
-Developer documentation
+Usage documentation  
+Developer documentation  
 
