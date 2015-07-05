@@ -51,4 +51,4 @@ Navigate to the PyPlan directory in your local machine using command prompt / te
 python main.py -v
 ```
 
-Refer to Command-line options section in [[Running simulations|Running simulations]] page to know more about the command line options available in PyPlan.
+Refer to [Command line options](https://github.com/shankarj/PyPlan/wiki/Running-simulations#command-line-options) section to know more about the command line options available in PyPlan.
