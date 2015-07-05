@@ -12,4 +12,4 @@
 * Extending PyPlan
 * Creating a new Simulator.
 * Creating a new Agent.
-* References
+* [[References|References]]
