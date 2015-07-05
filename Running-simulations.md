@@ -86,3 +86,9 @@ dealer_object.start_simulation()
 ```
 
 To understand how the dealer_object returns the result, please refer to [[Understanding simulation Results|Understanding simulation Results]]
+
+Command line options
+====================
+
+-j - Using a jobs file. Usage : python main.py -j [jobs file name]
+-v - Verbose. Outputs the results on the terminal. Usage : python main.py -v
