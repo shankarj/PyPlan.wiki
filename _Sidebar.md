@@ -2,8 +2,8 @@
 
 * [[Home|Home]]
 * [[Quick Start|Quick Start]]
-* Running simulations
-* Understanding simulation Results
+* [[Running simulations|Running simulations]]
+* [[Understanding simulation Results|Understanding simulation Results]]
 
 **Developer Documentation**
 
