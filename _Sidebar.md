@@ -7,9 +7,9 @@
 
 **Developer Documentation**
 
-* Understanding the architecture
-* Understanding main.py
-* Extending PyPlan
-* Creating a new Simulator.
-* Creating a new Agent.
+* [[Understanding the architecture|Understanding the architecture]]
+* [[Understanding main.py|Understanding main.py]]
+* [[Extending PyPlan|Extending PyPlan]]
+* [[Creating a new Simulator|Creating a new Simulator]]
+* [[Creating a new Agent|Creating a new Agent]]
 * [[References|References]]
