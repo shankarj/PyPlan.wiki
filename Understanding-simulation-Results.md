@@ -1,5 +1,5 @@
 Obtaining the results
-=====================
+---------------------
 
 The start_simulation() function of the dealer class executes the given simulations and internally stores the statistics of each run. The simulation_stats() function returns an array including the statistics and the winning agent of each simulation. We could obtain this information and process it as needed.
 
@@ -9,7 +9,7 @@ dealer_object.start_simulation()
 ```
 
 Understanding the results object
-================================
+--------------------------------
 
 The results object is a multidimensional array returned from the simulation_stats() function. It stores the reward and the action taken during each move of a game/simulation for all the games/simulations given in the configuration.
 
